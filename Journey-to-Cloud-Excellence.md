@@ -2,9 +2,7 @@
 * Cloud Ready to Cloud Optimized
 * Cloud Optimized to Cloud Native
 
-
-# Cloud Ready to Cloud Optimized
-# Immediate Considerations in order of priority
+# Immediate Considerations towards Cloud Optimized Operations in order of priority
 * Running Cost
 * Security
 * Manual work and flexibility
